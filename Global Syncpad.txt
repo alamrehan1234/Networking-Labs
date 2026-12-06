@@ -1,0 +1,12 @@
+Username: admin Secret: Admin@123
+###### Set Enable password#####
+First create username > line console 0 > login local > exit > write memory.
+#######CISCO ROUTER######
+$show (arp,dhcp (lease),hosts,host table,interfaces, ip, ipv6, login, mac-address-table, privilege,running-config | include username, snmp, tcp,users,version,vlan-switch(brief))
+
+$exit
+$reload ("It performs cold restart")
+$ping
+$traceroute
+$vlan
+$write memory

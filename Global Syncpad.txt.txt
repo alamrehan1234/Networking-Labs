@@ -1,9 +1,0 @@
-#######CISCO ROUTER######
-$show (arp,dhcp (lease),hosts,host table,interfaces, ip, ipv6, login, mac-address-table, privilege, snmp, tcp,users,version,vlan-switch(brief))
-
-$exit
-$reload ("It performs cold restart")
-ping
-traceroute
-vlan
-write
